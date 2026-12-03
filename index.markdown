@@ -12,7 +12,7 @@ I was a PhD student in Computer Science at the University of Illinois at Urbana-
 I completed a BSc in Combined Honours Computer Science and Mathematics and a
 MSc in Computer Science at the University of British Columbia (UBC) with [Will Evans](https://www.cs.ubc.ca/~will/). 
 
-You can see [a list of my papers here](#publications) and my [CV here](/cv.html) (Last updated Oct 2026), or if you prefer [Google Scholar](https://scholar.google.com/citations?user=whlzbc8AAAAJ&hl=en) or [DBLP](https://dblp.org/pid/87/10078.html). For recent personal updates, [see here](#news).
+You can see [a list of my papers here](#publications) and my [CV here](/cv.html) (Last updated Dec 2026), or if you prefer [Google Scholar](https://scholar.google.com/citations?user=whlzbc8AAAAJ&hl=en) or [DBLP](https://dblp.org/pid/87/10078.html). For recent personal updates, [see here](#news).
 
 ---   
 
@@ -22,11 +22,12 @@ My interests lie in theoretical computer science, predominantly in algorithms an
 
 Lately I've been thinking about problems in 
 *geometric graphs*
- ([diameter](https://arxiv.org/abs/2510.16346)
+ ([diameter](https://arxiv.org/abs/2510.16346),
   [UDGs](https://arxiv.org/abs/2407.15980),
   [emulators](https://arxiv.org/abs/2510.21700)),
 *planar graphs*
- ([MPC](https://doi.org/10.1137/1.9781611977912.155),
+ ([diameter](https://arxiv.org/abs/2611.05019),
+  [MPC](https://doi.org/10.1137/1.9781611977912.155),
   [steiner trees](https://doi.org/10.48550/arXiv.2407.01904)),
 and *minor-free graphs*
  ([diameter and distance oracles](https://arxiv.org/abs/2410.12003)).

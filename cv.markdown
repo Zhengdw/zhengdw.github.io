@@ -1,14 +1,18 @@
 ---
-layout: default
+layout: null
 title: "CV"
-redirect_to: https://zhengdw.github.io/assets/cv.pdf
 ---
 
-<li class="inline-block">
-  <a
-  target="_blank"
-  class="align-middle link-primary mr-2 mr-lg-0 ml-lg-2"
-  href="/assets/cv.pdf"
-  >CV</a>
-</li>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>CV</title>
+    <meta http-equiv="refresh" content="0; url={{ '/assets/cv.pdf' | relative_url }}">
+    <link rel="canonical" href="{{ '/assets/cv.pdf' | relative_url }}">
+  </head>
+  <body>
+    <p><a href="{{ '/assets/cv.pdf' | relative_url }}">View my CV</a></p>
+  </body>
+</html>
 
